@@ -1,0 +1,1802 @@
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 19:25:50.442913
+Status: Success
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 19:25:57.682085
+Status: Error
+Error:
+bash: line 1: tree: command not found
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 19:26:14.645177
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 19:26:42.851168
+Status: Error
+Error:
+bash: line 1: rook: command not found
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 19:26:49.570449
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 19:27:00.240595
+Status: Error
+Output:
+/home/rook
+Error:
+bash: line 1: cd: Godwin: No such file or directory
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 19:27:21.860683
+Status: Error
+Error:
+bash: line 1: pwdl: command not found
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 19:29:16.129108
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.3 ---
+Time: 2025-10-03 19:31:19.343608
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 19:36:09.022103
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 19:38:10.806105
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.3 ---
+Time: 2025-10-03 19:41:52.964021
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 4%Reading package lists... 4%Reading package lists... 31%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 51%Reading package lists... 51%Reading package lists... 60%Reading package lists... 67%Reading package lists... 67%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 72%Reading package lists... 72%Reading package lists... 80%Reading package lists... 80%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... 67%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+The following additional packages will be installed:
+  libblas3 liblinear4 liblua5.3-0 libpcap0.8 lua-lpeg nmap-common
+Suggested packages:
+  liblinear-tools liblinear-dev ncat ndiff zenmap
+The following NEW packages will be installed:
+  libblas3 liblinear4 liblua5.3-0 libpcap0.8 lua-lpeg nmap nmap-common
+0 upgraded, 7 newly installed, 0 to remove and 5 not upgraded.
+Need to get 6258 kB of archives.
+After this operation, 27.2 MB of additional disk space will be used.
+Do you want to continue? [Y/n] Abort.
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:43:14.022573
+Status: Success
+Output:
+rook
+rook
+[33m0% [Working][0m[33m0% [Connecting to archive.ubuntu.com (185.125.190.39)] [Connecting to security.[0m[33m                                                                               0% [Waiting for headers] [Waiting for headers][0m                                              Get:1 http://archive.ubuntu.com/ubuntu jammy InRelease [270 kB]
+                                              Get:2 http://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+[33m0% [1 InRelease 4932 B/270 kB 2%] [2 InRelease 12.4 kB/129 kB 10%][0m[33m0% [1 InRelease 13.3 kB/270 kB 5%] [2 InRelease 23.8 kB/129 kB 18%][0m[33m0% [1 InRelease 21.7 kB/270 kB 8%] [2 InRelease 45.3 kB/129 kB 35%][0m[33m0% [1 InRelease 56.3 kB/270 kB 21%] [2 InRelease 114 kB/129 kB 88%][0m[33m                                                                   0% [1 InRelease 60.5 kB/270 kB 22%][0m[33m0% [1 InRelease 60.5 kB/270 kB 22%][0m                                   Get:3 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [71.0 kB]
+[33m0% [1 InRelease 128 kB/270 kB 47%] [3 Packages 3566 B/71.0 kB 5%][0m[33m                                                                 0% [1 InRelease 196 kB/270 kB 72%][0m[33m0% [3 Packages store 0 B] [1 InRelease 196 kB/270 kB 72%] [Waiting for headers][0m[33m                                                                               0% [1 InRelease 202 kB/270 kB 75%] [Waiting for headers][0m[33m                                                        0% [Waiting for headers] [Waiting for headers][0m                                              Get:4 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [5712 kB]
+[33m0% [Waiting for headers] [4 Packages 1027 B/5712 kB 0%][0m                                                       Get:5 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+[33m0% [5 InRelease 6502 B/128 kB 5%] [4 Packages 22.6 kB/5712 kB 0%][0m[33m0% [5 InRelease 24.8 kB/128 kB 19%] [4 Packages 32.7 kB/5712 kB 1%][0m[33m                                                                   0% [4 Packages 75.8 kB/5712 kB 1%][0m                                  Get:6 http://archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+[33m0% [6 InRelease 2836 B/127 kB 2%] [4 Packages 149 kB/5712 kB 3%][0m[33m0% [6 InRelease 40.6 kB/127 kB 32%] [4 Packages 158 kB/5712 kB 3%][0m[33m                                                                  0% [4 Packages 196 kB/5712 kB 3%][0m                                 Get:7 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages [1792 kB]
+[33m0% [7 Packages 1855 B/1792 kB 0%] [4 Packages 359 kB/5712 kB 6%][0m[33m15% [7 Packages 12.9 kB/1792 kB 1%] [4 Packages 364 kB/5712 kB 6%][0m[33m15% [7 Packages 172 kB/1792 kB 10%] [4 Packages 534 kB/5712 kB 9%][0m[33m17% [7 Packages 336 kB/1792 kB 19%] [4 Packages 929 kB/5712 kB 16%][0m[33m19% [7 Packages 610 kB/1792 kB 34%] [4 Packages 1818 kB/5712 kB 32%][0m[33m22% [7 Packages 865 kB/1792 kB 48%] [4 Packages 3289 kB/5712 kB 58%][0m[33m26% [7 Packages 1089 kB/1792 kB 61%] [4 Packages 5138 kB/5712 kB 90%][0m[33m27% [7 Packages 1307 kB/1792 kB 73%]                          330 kB/s 1min 44s[0m                                                                               Get:8 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1275 kB]
+[33m                                                                               28% [7 Packages 1307 kB/1792 kB 73%] [8 Packages 80.5 kB/1275 kB 6%][0m[33m28% [4 Packages store 0 B] [7 Packages 1307 kB/1792 kB 73%] [8 Packages 182 kB/[0m[33m30% [4 Packages store 0 B] [7 Packages 1311 kB/1792 kB 73%]   330 kB/s 1min 40s[0m                                                                               Get:9 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [3412 kB]
+[33m30% [4 Packages store 0 B] [7 Packages 1311 kB/1792 kB 73%] [9 Packages 86.3 kB[0m[33m                                                                               36% [7 Packages 1535 kB/1792 kB 86%] [9 Packages 2573 kB/3412 kB 75%][0m[33m36% [8 Packages store 0 B] [7 Packages 1535 kB/1792 kB 86%] [9 Packages 2573 kB[0m[33m                                                                               36% [7 Packages 1584 kB/1792 kB 88%] [9 Packages 2622 kB/3412 kB 77%][0m[33m38% [Waiting for headers] [9 Packages 3403 kB/3412 kB 100%]   330 kB/s 1min 28s[0m                                                                               Get:10 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
+[33m                                                                               38% [10 Packages 40.4 kB/17.5 MB 0%] [9 Packages 3403 kB/3412 kB 100%][0m[33m38% [7 Packages store 0 B] [10 Packages 50.7 kB/17.5 MB 0%] [9 Packages 3403 kB[0m[33m                                                                               39% [10 Packages 122 kB/17.5 MB 1%] [9 Packages 3403 kB/3412 kB 100%][0m[33m40% [10 Packages 405 kB/17.5 MB 2%] [9 Packages 3403 kB/3412 kB 100%][0m[33m40% [10 Packages 703 kB/17.5 MB 4%] [9 Packages 3403 kB/3412 kB 100%][0m[33m41% [10 Packages 1033 kB/17.5 MB 6%] [9 Packages 3409 kB/3412 kB 100%][0m[33m41% [10 Packages 1168 kB/17.5 MB 7%]                          330 kB/s 1min 25s[0m[33m41% [9 Packages store 0 B] [10 Packages 1172 kB/17.5 MB 7%]   330 kB/s 1min 25s[0m[33m42% [10 Packages 1302 kB/17.5 MB 7%]                          330 kB/s 1min 24s[0m[33m43% [10 Packages 1673 kB/17.5 MB 10%]                         330 kB/s 1min 23s[0m[33m43% [10 Packages 2032 kB/17.5 MB 12%]                         330 kB/s 1min 22s[0m[33m44% [10 Packages 2406 kB/17.5 MB 14%]                             2107 kB/s 12s[0m[33m45% [10 Packages 2928 kB/17.5 MB 17%]                             2107 kB/s 12s[0m[33m46% [10 Packages 3369 kB/17.5 MB 19%]                             2107 kB/s 12s[0m[33m47% [10 Packages 3888 kB/17.5 MB 22%]                             2107 kB/s 12s[0m[33m48% [10 Packages 4466 kB/17.5 MB 26%]                             2107 kB/s 11s[0m[33m49% [10 Packages 5027 kB/17.5 MB 29%]                             2107 kB/s 11s[0m[33m50% [10 Packages 5688 kB/17.5 MB 33%]                             2107 kB/s 11s[0m[33m52% [10 Packages 6366 kB/17.5 MB 36%]                             2107 kB/s 10s[0m[33m53% [10 Packages 7013 kB/17.5 MB 40%]                             2107 kB/s 10s[0m[33m54% [10 Packages 7791 kB/17.5 MB 45%]                             2107 kB/s 10s[0m[33m55% [10 Packages 8424 kB/17.5 MB 48%]                              2107 kB/s 9s[0m[33m56% [10 Packages 8782 kB/17.5 MB 50%]                              2107 kB/s 9s[0m[33m57% [10 Packages 9052 kB/17.5 MB 52%]                             1106 kB/s 18s[0m[33m57% [10 Packages 9134 kB/17.5 MB 52%]                             1106 kB/s 18s[0m[33m57% [10 Packages 9286 kB/17.5 MB 53%]                             1106 kB/s 18s[0m[33m57% [10 Packages 9378 kB/17.5 MB 54%]                             1106 kB/s 18s[0m[33m57% [10 Packages 9378 kB/17.5 MB 54%]                             1106 kB/s 18s[0m[33m57% [10 Packages 9378 kB/17.5 MB 54%]                             1106 kB/s 18s[0m[33m57% [10 Packages 9378 kB/17.5 MB 54%]                             1106 kB/s 18s[0m[33m57% [10 Packages 9378 kB/17.5 MB 54%]                             1106 kB/s 18s[0m[33m59% [10 Packages 10.2 MB/17.5 MB 59%]                             1106 kB/s 17s[0m[33m59% [10 Packages 10.5 MB/17.5 MB 60%]                             1106 kB/s 17s[0m[33m59% [10 Packages 10.5 MB/17.5 MB 60%]                             1106 kB/s 17s[0m[33m59% [10 Packages 10.5 MB/17.5 MB 60%]                             1106 kB/s 17s[0m[33m59% [10 Packages 10.5 MB/17.5 MB 60%]                         239 kB/s 1min 18s[0m[33m59% [10 Packages 10.5 MB/17.5 MB 60%]                         239 kB/s 1min 18s[0m[33m59% [10 Packages 10.5 MB/17.5 MB 60%]                         239 kB/s 1min 18s[0m[33m59% [10 Packages 10.5 MB/17.5 MB 60%]                         239 kB/s 1min 18s[0m[33m59% [10 Packages 10.5 MB/17.5 MB 60%]                         239 kB/s 1min 18s[0m[33m59% [10 Packages 10.5 MB/17.5 MB 60%]                         239 kB/s 1min 18s[0m[33m60% [10 Packages 10.7 MB/17.5 MB 61%]                         239 kB/s 1min 18s[0m[33m60% [10 Packages 10.8 MB/17.5 MB 62%]                         239 kB/s 1min 17s[0m[33m60% [10 Packages 11.0 MB/17.5 MB 63%]                         239 kB/s 1min 16s[0m[33m62% [10 Packages 11.8 MB/17.5 MB 68%]                         239 kB/s 1min 13s[0m[33m62% [10 Packages 12.0 MB/17.5 MB 69%]                         239 kB/s 1min 12s[0m[33m62% [10 Packages 12.1 MB/17.5 MB 69%]                         239 kB/s 1min 12s[0m[33m62% [10 Packages 12.1 MB/17.5 MB 69%]                          272 kB/s 1min 3s[0m[33m62% [10 Packages 12.1 MB/17.5 MB 69%]                          272 kB/s 1min 3s[0m[33m62% [10 Packages 12.1 MB/17.5 MB 69%]                          272 kB/s 1min 3s[0m[33m64% [10 Packages 12.9 MB/17.5 MB 74%]                              272 kB/s 60s[0m[33m65% [10 Packages 13.4 MB/17.5 MB 77%]                              272 kB/s 58s[0m[33m65% [10 Packages 13.7 MB/17.5 MB 78%]                              272 kB/s 57s[0m[33m66% [10 Packages 14.0 MB/17.5 MB 80%]                              272 kB/s 56s[0m[33m66% [10 Packages 14.2 MB/17.5 MB 82%]                              272 kB/s 55s[0m[33m67% [10 Packages 14.5 MB/17.5 MB 83%]                              272 kB/s 54s[0m[33m68% [10 Packages 14.9 MB/17.5 MB 85%]                              272 kB/s 53s[0m[33m68% [10 Packages 15.1 MB/17.5 MB 86%]                              272 kB/s 52s[0m[33m68% [10 Packages 15.3 MB/17.5 MB 88%]                              272 kB/s 51s[0m[33m69% [10 Packages 15.5 MB/17.5 MB 88%]                              555 kB/s 24s[0m[33m69% [10 Packages 15.5 MB/17.5 MB 89%]                              555 kB/s 24s[0m[33m69% [10 Packages 15.5 MB/17.5 MB 89%]                              555 kB/s 24s[0m[33m70% [10 Packages 15.9 MB/17.5 MB 91%]                              555 kB/s 24s[0m[33m70% [10 Packages 15.9 MB/17.5 MB 91%]                              555 kB/s 24s[0m[33m70% [10 Packages 15.9 MB/17.5 MB 91%]                              555 kB/s 24s[0m[33m70% [10 Packages 15.9 MB/17.5 MB 91%]                              555 kB/s 24s[0m[33m70% [10 Packages 16.1 MB/17.5 MB 92%]                              555 kB/s 23s[0m[33m70% [10 Packages 16.2 MB/17.5 MB 93%]                              555 kB/s 23s[0m[33m70% [10 Packages 16.3 MB/17.5 MB 93%]                              555 kB/s 23s[0m[33m71% [10 Packages 16.5 MB/17.5 MB 95%]                              555 kB/s 23s[0m[33m71% [10 Packages 16.8 MB/17.5 MB 96%]                              555 kB/s 22s[0m[33m72% [10 Packages 17.2 MB/17.5 MB 99%]                              293 kB/s 41s[0m[33m72% [10 Packages 17.3 MB/17.5 MB 99%]                              293 kB/s 41s[0m[33m72% [10 Packages 17.4 MB/17.5 MB 100%]                             293 kB/s 40s[0m[33m73% [Working]                                                      293 kB/s 40s[0m                                                                               Get:11 http://archive.ubuntu.com/ubuntu jammy/restricted amd64 Packages [164 kB]
+[33m73% [11 Packages 482 B/164 kB 0%]                                  293 kB/s 40s[0m[33m73% [10 Packages store 0 B] [11 Packages 482 B/164 kB 0%]          293 kB/s 40s[0m[33m73% [10 Packages store 0 B]                                        293 kB/s 39s[0m                                                                               Get:12 http://archive.ubuntu.com/ubuntu jammy/multiverse amd64 Packages [266 kB]
+[33m73% [10 Packages store 0 B] [12 Packages 17 B/266 kB 0%]           293 kB/s 39s[0m[33m73% [10 Packages store 0 B] [Waiting for headers]                  293 kB/s 38s[0m                                                                               Get:13 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [69.1 kB]
+[33m73% [10 Packages store 0 B] [13 Packages 3826 B/69.1 kB 6%]        293 kB/s 38s[0m[33m74% [10 Packages store 0 B]                                        293 kB/s 38s[0m                                                                               Get:14 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [5907 kB]
+[33m74% [10 Packages store 0 B] [14 Packages 3098 B/5907 kB 0%]        293 kB/s 38s[0m[33m74% [14 Packages 76.9 kB/5907 kB 1%]                               293 kB/s 38s[0m[33m74% [11 Packages store 0 B] [14 Packages 76.9 kB/5907 kB 1%]       293 kB/s 38s[0m[33m75% [14 Packages 86.9 kB/5907 kB 1%]                               293 kB/s 38s[0m[33m75% [12 Packages store 0 B] [14 Packages 86.9 kB/5907 kB 1%]       293 kB/s 38s[0m[33m75% [14 Packages 98.4 kB/5907 kB 2%]                               293 kB/s 38s[0m[33m75% [13 Packages store 0 B] [14 Packages 98.4 kB/5907 kB 2%]       293 kB/s 38s[0m[33m76% [14 Packages 103 kB/5907 kB 2%]                                293 kB/s 38s[0m[33m76% [14 Packages 299 kB/5907 kB 5%]                                293 kB/s 37s[0m[33m77% [14 Packages 662 kB/5907 kB 11%]                               293 kB/s 36s[0m[33m78% [14 Packages 950 kB/5907 kB 16%]                               293 kB/s 35s[0m[33m78% [14 Packages 1323 kB/5907 kB 22%]                              293 kB/s 34s[0m[33m79% [14 Packages 1589 kB/5907 kB 27%]                              293 kB/s 33s[0m[33m79% [14 Packages 1931 kB/5907 kB 33%]                              293 kB/s 32s[0m[33m80% [14 Packages 2492 kB/5907 kB 42%]                              293 kB/s 30s[0m[33m81% [14 Packages 2892 kB/5907 kB 49%]                              293 kB/s 28s[0m[33m82% [14 Packages 3329 kB/5907 kB 56%]                              645 kB/s 12s[0m[33m83% [14 Packages 3784 kB/5907 kB 64%]                              645 kB/s 11s[0m[33m83% [14 Packages 4092 kB/5907 kB 69%]                              645 kB/s 11s[0m[33m84% [14 Packages 4491 kB/5907 kB 76%]                              645 kB/s 10s[0m[33m86% [14 Packages 5292 kB/5907 kB 90%]                               645 kB/s 9s[0m[33m87% [14 Packages 5907 kB/5907 kB 100%]                              645 kB/s 8s[0m[33m87% [Working]                                                       645 kB/s 8s[0m                                                                               Get:15 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [3738 kB]
+[33m87% [15 Packages 1249 B/3738 kB 0%]                                 645 kB/s 8s[0m[33m87% [14 Packages store 0 B] [15 Packages 1249 B/3738 kB 0%]         645 kB/s 8s[0m[33m88% [15 Packages 402 kB/3738 kB 11%]                                645 kB/s 7s[0m[33m90% [15 Packages 1081 kB/3738 kB 29%]                               645 kB/s 6s[0m[33m91% [15 Packages 1807 kB/3738 kB 48%]                               645 kB/s 5s[0m[33m92% [15 Packages 2568 kB/3738 kB 69%]                               645 kB/s 4s[0m[33m94% [15 Packages 3329 kB/3738 kB 89%]                               645 kB/s 3s[0m[33m95% [Working]                                                       645 kB/s 2s[0m                                                                               Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1580 kB]
+[33m95% [16 Packages 4978 B/1580 kB 0%]                                 645 kB/s 2s[0m[33m95% [15 Packages store 0 B] [16 Packages 4978 B/1580 kB 0%]         645 kB/s 2s[0m[33m96% [16 Packages 284 kB/1580 kB 18%]                                645 kB/s 2s[0m[33m97% [16 Packages 1189 kB/1580 kB 75%]                               645 kB/s 0s[0m[33m98% [Working]                                                      1303 kB/s 0s[0m[33m98% [16 Packages store 0 B] [Connecting to archive.ubuntu.com]     1303 kB/s 0s[0m[33m99% [Connecting to archive.ubuntu.com (91.189.91.81)]              1303 kB/s 0s[0m                                                                               Get:17 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [35.2 kB]
+[33m99% [17 Packages 12.4 kB/35.2 kB 35%]                              1303 kB/s 0s[0m[33m99% [Working]                                                      1303 kB/s 0s[0m[33m99% [17 Packages store 0 B] [Waiting for headers]                  1303 kB/s 0s[0m[33m99% [Waiting for headers]                                          1303 kB/s 0s[0m                                                                               Get:18 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [83.9 kB]
+[33m99% [18 Packages 1030 B/83.9 kB 1%]                                1303 kB/s 0s[0m[33m99% [18 Packages 37.8 kB/83.9 kB 45%]                              1303 kB/s 0s[0m[33m99% [Working]                                                      1303 kB/s 0s[0m[33m99% [18 Packages store 0 B]                                        1303 kB/s 0s[0m[33m100% [Working]                                                     1303 kB/s 0s[0m                                                                               Fetched 42.2 MB in 57s (744 kB/s)
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 4%Reading package lists... 4%Reading package lists... 33%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 51%Reading package lists... 51%Reading package lists... 67%Reading package lists... 67%Reading package lists... 70%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 72%Reading package lists... 72%Reading package lists... 80%Reading package lists... 80%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+5 packages can be upgraded. Run 'apt list --upgradable' to see them.
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 19:44:36.766559
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:46:53.633849
+Status: Success
+Output:
+rook
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:52:41.383334
+Status: Error
+Error:
+bash: line 1: hping3: command not found
+
+--- 172.25.0.11 ---
+Time: 2025-10-03 19:52:51.057744
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.8 ---
+Time: 2025-10-03 19:52:51.129432
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.9 ---
+Time: 2025-10-03 19:52:51.167102
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 19:52:51.183772
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.10 ---
+Time: 2025-10-03 19:52:51.213943
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.5 ---
+Time: 2025-10-03 19:52:51.232086
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 19:52:51.247004
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.13 ---
+Time: 2025-10-03 19:52:51.285593
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.12 ---
+Time: 2025-10-03 19:52:51.343595
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 19:52:54.101946
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 19:52:54.332711
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 4%Reading package lists... 4%Reading package lists... 29%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 51%Reading package lists... 51%Reading package lists... 67%Reading package lists... 67%Reading package lists... 67%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 72%Reading package lists... 72%Reading package lists... 80%Reading package lists... 80%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... 81%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+The following additional packages will be installed:
+  libpcap0.8 libtcl8.6 tzdata
+Suggested packages:
+  tcl8.6
+The following NEW packages will be installed:
+  hping3 libpcap0.8 libtcl8.6 tzdata
+0 upgraded, 4 newly installed, 0 to remove and 5 not upgraded.
+Need to get 1587 kB of archives.
+After this operation, 8824 kB of additional disk space will be used.
+Do you want to continue? [Y/n] Abort.
+
+--- 172.25.0.3 ---
+Time: 2025-10-03 19:52:54.372040
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 4%Reading package lists... 4%Reading package lists... 35%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 51%Reading package lists... 51%Reading package lists... 67%Reading package lists... 67%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 72%Reading package lists... 72%Reading package lists... 80%Reading package lists... 80%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... 91%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+The following additional packages will be installed:
+  libpcap0.8 libtcl8.6 tzdata
+Suggested packages:
+  tcl8.6
+The following NEW packages will be installed:
+  hping3 libpcap0.8 libtcl8.6 tzdata
+0 upgraded, 4 newly installed, 0 to remove and 5 not upgraded.
+Need to get 1587 kB of archives.
+After this operation, 8824 kB of additional disk space will be used.
+Do you want to continue? [Y/n] Abort.
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:52:54.398594
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 4%Reading package lists... 4%Reading package lists... 34%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 51%Reading package lists... 51%Reading package lists... 67%Reading package lists... 67%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 72%Reading package lists... 72%Reading package lists... 72%Reading package lists... 80%Reading package lists... 80%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... 99%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+The following additional packages will be installed:
+  libpcap0.8 libtcl8.6 tzdata
+Suggested packages:
+  tcl8.6
+The following NEW packages will be installed:
+  hping3 libpcap0.8 libtcl8.6 tzdata
+0 upgraded, 4 newly installed, 0 to remove and 5 not upgraded.
+Need to get 1587 kB of archives.
+After this operation, 8824 kB of additional disk space will be used.
+Do you want to continue? [Y/n] Abort.
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:53:10.765862
+Status: Success
+Output:
+rook
+sudo: hping3: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:53:21.956012
+Status: Error
+Error:
+bash: line 1: hping3: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:53:30.504055
+Status: Success
+Output:
+rook
+sudo: hping3: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:53:46.801929
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 4%Reading package lists... 4%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 51%Reading package lists... 51%Reading package lists... 67%Reading package lists... 67%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 72%Reading package lists... 72%Reading package lists... 80%Reading package lists... 80%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... 51%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+The following additional packages will be installed:
+  libpcap0.8 libtcl8.6 tzdata
+Suggested packages:
+  tcl8.6
+The following NEW packages will be installed:
+  hping3 libpcap0.8 libtcl8.6 tzdata
+0 upgraded, 4 newly installed, 0 to remove and 5 not upgraded.
+Need to get 1587 kB of archives.
+After this operation, 8824 kB of additional disk space will be used.
+Do you want to continue? [Y/n] Abort.
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:53:58.442619
+Status: Success
+Output:
+rook
+sudo: hping3: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:54:19.310779
+Status: Error
+Error:
+bash: line 1: hping3: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:54:31.176519
+Status: Success
+Output:
+rook
+sudo: hping3: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:54:46.047325
+Status: Success
+Output:
+rook
+sudo: hping3: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:55:09.193025
+Status: Error
+Error:
+bash: line 1: nmap: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:55:13.427445
+Status: Success
+Output:
+rook
+sudo: nmap: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:55:25.570672
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 4%Reading package lists... 4%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 51%Reading package lists... 51%Reading package lists... 67%Reading package lists... 67%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 72%Reading package lists... 72%Reading package lists... 80%Reading package lists... 80%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 35%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+The following additional packages will be installed:
+  libblas3 liblinear4 liblua5.3-0 libpcap0.8 lua-lpeg nmap-common
+Suggested packages:
+  liblinear-tools liblinear-dev ncat ndiff zenmap
+The following NEW packages will be installed:
+  libblas3 liblinear4 liblua5.3-0 libpcap0.8 lua-lpeg nmap nmap-common
+0 upgraded, 7 newly installed, 0 to remove and 5 not upgraded.
+Need to get 6258 kB of archives.
+After this operation, 27.2 MB of additional disk space will be used.
+Do you want to continue? [Y/n] Abort.
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:55:39.593297
+Status: Error
+Error:
+bash: line 1: y: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:56:14.321841
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 4%Reading package lists... 4%Reading package lists... 40%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 41%Reading package lists... 51%Reading package lists... 51%Reading package lists... 67%Reading package lists... 67%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 71%Reading package lists... 72%Reading package lists... 72%Reading package lists... 80%Reading package lists... 80%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 28%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+The following additional packages will be installed:
+  libblas3 liblinear4 liblua5.3-0 libpcap0.8 lua-lpeg nmap-common
+Suggested packages:
+  liblinear-tools liblinear-dev ncat ndiff zenmap
+The following NEW packages will be installed:
+  libblas3 liblinear4 liblua5.3-0 libpcap0.8 lua-lpeg nmap nmap-common
+0 upgraded, 7 newly installed, 0 to remove and 5 not upgraded.
+Need to get 6258 kB of archives.
+After this operation, 27.2 MB of additional disk space will be used.
+[33m0% [Working][0m[33m0% [Waiting for headers][0m                        Get:1 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpcap0.8 amd64 1.10.1-4ubuntu1.22.04.1 [145 kB]
+[33m0% [1 libpcap0.8 11.1 kB/145 kB 8%][0m[33m0% [1 libpcap0.8 37.7 kB/145 kB 26%][0m[33m1% [1 libpcap0.8 97.3 kB/145 kB 67%][0m[33m                                    5% [Working][0m            Get:2 http://archive.ubuntu.com/ubuntu jammy/main amd64 libblas3 amd64 3.10.0-2ubuntu1 [228 kB]
+[33m5% [2 libblas3 976 B/228 kB 0%][0m[33m                               10% [Working][0m             Get:3 http://archive.ubuntu.com/ubuntu jammy/universe amd64 liblinear4 amd64 2.3.0+dfsg-5 [41.4 kB]
+[33m10% [3 liblinear4 436 B/41.4 kB 1%][0m                                   Get:4 http://archive.ubuntu.com/ubuntu jammy/main amd64 liblua5.3-0 amd64 5.3.6-1build1 [140 kB]
+[33m                                   14% [4 liblua5.3-0 0 B/140 kB 0%][0m[33m                                 19% [Waiting for headers][0m                         Get:5 http://archive.ubuntu.com/ubuntu jammy/universe amd64 lua-lpeg amd64 1.0.2-1 [31.4 kB]
+[33m19% [5 lua-lpeg 1700 B/31.4 kB 5%][0m[33m                                  22% [Waiting for headers][0m                         Get:6 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 nmap-common all 7.91+dfsg1+really7.80+dfsg1-2ubuntu0.1 [3940 kB]
+[33m22% [6 nmap-common 5498 B/3940 kB 0%][0m[33m28% [6 nmap-common 474 kB/3940 kB 12%][0m[33m34% [6 nmap-common 984 kB/3940 kB 25%][0m[33m42% [6 nmap-common 1555 kB/3940 kB 39%][0m[33m51% [6 nmap-common 2274 kB/3940 kB 58%][0m[33m57% [6 nmap-common 2745 kB/3940 kB 70%][0m[33m59% [6 nmap-common 2932 kB/3940 kB 74%]                             579 kB/s 4s[0m[33m64% [6 nmap-common 3281 kB/3940 kB 83%]                             579 kB/s 4s[0m[33m69% [6 nmap-common 3672 kB/3940 kB 93%]                             579 kB/s 3s[0m[33m75% [Waiting for headers]                                           579 kB/s 2s[0m                                                                               Get:7 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 nmap amd64 7.91+dfsg1+really7.80+dfsg1-2ubuntu0.1 [1731 kB]
+[33m75% [7 nmap 20.2 kB/1731 kB 1%]                                     579 kB/s 2s[0m[33m80% [7 nmap 368 kB/1731 kB 21%]                                     579 kB/s 2s[0m[33m82% [7 nmap 526 kB/1731 kB 30%]                                     579 kB/s 2s[0m[33m83% [7 nmap 613 kB/1731 kB 35%]                                     579 kB/s 1s[0m[33m83% [7 nmap 613 kB/1731 kB 35%]                                     579 kB/s 1s[0m[33m83% [7 nmap 613 kB/1731 kB 35%]                                     579 kB/s 1s[0m[33m83% [7 nmap 613 kB/1731 kB 35%]                                     579 kB/s 1s[0m[33m85% [7 nmap 784 kB/1731 kB 45%]                                     579 kB/s 1s[0m[33m100% [Working]                                                      579 kB/s 0s[0m                                                                               Fetched 6258 kB in 11s (553 kB/s)
+debconf: delaying package configuration, since apt-utils is not installed
+
+7[0;23r8[1ASelecting previously unselected package libpcap0.8:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 10732 files and directories currently installed.)
+Preparing to unpack .../0-libpcap0.8_1.10.1-4ubuntu1.22.04.1_amd64.deb ...
+7[24;0f[42m[30mProgress: [  0%][49m[39m [..........................................................] 87[24;0f[42m[30mProgress: [  3%][49m[39m [##........................................................] 8Unpacking libpcap0.8:amd64 (1.10.1-4ubuntu1.22.04.1) ...
+7[24;0f[42m[30mProgress: [  7%][49m[39m [####......................................................] 8Selecting previously unselected package libblas3:amd64.
+Preparing to unpack .../1-libblas3_3.10.0-2ubuntu1_amd64.deb ...
+7[24;0f[42m[30mProgress: [ 10%][49m[39m [######....................................................] 8Unpacking libblas3:amd64 (3.10.0-2ubuntu1) ...
+7[24;0f[42m[30mProgress: [ 14%][49m[39m [########..................................................] 8Selecting previously unselected package liblinear4:amd64.
+Preparing to unpack .../2-liblinear4_2.3.0+dfsg-5_amd64.deb ...
+7[24;0f[42m[30mProgress: [ 17%][49m[39m [#########.................................................] 8Unpacking liblinear4:amd64 (2.3.0+dfsg-5) ...
+7[24;0f[42m[30mProgress: [ 21%][49m[39m [############..............................................] 8Selecting previously unselected package liblua5.3-0:amd64.
+Preparing to unpack .../3-liblua5.3-0_5.3.6-1build1_amd64.deb ...
+7[24;0f[42m[30mProgress: [ 24%][49m[39m [##############............................................] 8Unpacking liblua5.3-0:amd64 (5.3.6-1build1) ...
+7[24;0f[42m[30mProgress: [ 28%][49m[39m [################..........................................] 8Selecting previously unselected package lua-lpeg:amd64.
+Preparing to unpack .../4-lua-lpeg_1.0.2-1_amd64.deb ...
+7[24;0f[42m[30mProgress: [ 31%][49m[39m [##################........................................] 8Unpacking lua-lpeg:amd64 (1.0.2-1) ...
+7[24;0f[42m[30mProgress: [ 34%][49m[39m [###################.......................................] 8Selecting previously unselected package nmap-common.
+Preparing to unpack .../5-nmap-common_7.91+dfsg1+really7.80+dfsg1-2ubuntu0.1_all.deb ...
+7[24;0f[42m[30mProgress: [ 38%][49m[39m [######################....................................] 8Unpacking nmap-common (7.91+dfsg1+really7.80+dfsg1-2ubuntu0.1) ...
+7[24;0f[42m[30mProgress: [ 41%][49m[39m [########################..................................] 8Selecting previously unselected package nmap.
+Preparing to unpack .../6-nmap_7.91+dfsg1+really7.80+dfsg1-2ubuntu0.1_amd64.deb ...
+7[24;0f[42m[30mProgress: [ 45%][49m[39m [##########################................................] 8Unpacking nmap (7.91+dfsg1+really7.80+dfsg1-2ubuntu0.1) ...
+7[24;0f[42m[30mProgress: [ 48%][49m[39m [############################..............................] 8Setting up lua-lpeg:amd64 (1.0.2-1) ...
+7[24;0f[42m[30mProgress: [ 52%][49m[39m [#############################.............................] 87[24;0f[42m[30mProgress: [ 55%][49m[39m [################################..........................] 8Setting up libblas3:amd64 (3.10.0-2ubuntu1) ...
+7[24;0f[42m[30mProgress: [ 59%][49m[39m [##################################........................] 8update-alternatives: using /usr/lib/x86_64-linux-gnu/blas/libblas.so.3 to provide /usr/lib/x86_64-linux-gnu/libblas.so.3 (libblas.so.3-x86_64-linux-gnu) in auto mode
+7[24;0f[42m[30mProgress: [ 62%][49m[39m [####################################......................] 8Setting up libpcap0.8:amd64 (1.10.1-4ubuntu1.22.04.1) ...
+7[24;0f[42m[30mProgress: [ 66%][49m[39m [######################################....................] 87[24;0f[42m[30mProgress: [ 69%][49m[39m [#######################################...................] 8Setting up nmap-common (7.91+dfsg1+really7.80+dfsg1-2ubuntu0.1) ...
+7[24;0f[42m[30mProgress: [ 72%][49m[39m [##########################################................] 87[24;0f[42m[30mProgress: [ 76%][49m[39m [############################################..............] 8Setting up liblua5.3-0:amd64 (5.3.6-1build1) ...
+7[24;0f[42m[30mProgress: [ 79%][49m[39m [##############################################............] 87[24;0f[42m[30mProgress: [ 83%][49m[39m [################################################..........] 8Setting up liblinear4:amd64 (2.3.0+dfsg-5) ...
+7[24;0f[42m[30mProgress: [ 86%][49m[39m [##################################################........] 87[24;0f[42m[30mProgress: [ 90%][49m[39m [####################################################......] 8Setting up nmap (7.91+dfsg1+really7.80+dfsg1-2ubuntu0.1) ...
+7[24;0f[42m[30mProgress: [ 93%][49m[39m [#####################################################.....] 87[24;0f[42m[30mProgress: [ 97%][49m[39m [########################################################..] 8Processing triggers for libc-bin (2.35-0ubuntu3.10) ...
+
+7[0;24r8[1A[J
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:56:23.573345
+Status: Success
+Output:
+Nmap 7.80 ( https://nmap.org )
+Usage: nmap [Scan Type(s)] [Options] {target specification}
+TARGET SPECIFICATION:
+  Can pass hostnames, IP addresses, networks, etc.
+  Ex: scanme.nmap.org, microsoft.com/24, 192.168.0.1; 10.0.0-255.1-254
+  -iL <inputfilename>: Input from list of hosts/networks
+  -iR <num hosts>: Choose random targets
+  --exclude <host1[,host2][,host3],...>: Exclude hosts/networks
+  --excludefile <exclude_file>: Exclude list from file
+HOST DISCOVERY:
+  -sL: List Scan - simply list targets to scan
+  -sn: Ping Scan - disable port scan
+  -Pn: Treat all hosts as online -- skip host discovery
+  -PS/PA/PU/PY[portlist]: TCP SYN/ACK, UDP or SCTP discovery to given ports
+  -PE/PP/PM: ICMP echo, timestamp, and netmask request discovery probes
+  -PO[protocol list]: IP Protocol Ping
+  -n/-R: Never do DNS resolution/Always resolve [default: sometimes]
+  --dns-servers <serv1[,serv2],...>: Specify custom DNS servers
+  --system-dns: Use OS's DNS resolver
+  --traceroute: Trace hop path to each host
+SCAN TECHNIQUES:
+  -sS/sT/sA/sW/sM: TCP SYN/Connect()/ACK/Window/Maimon scans
+  -sU: UDP Scan
+  -sN/sF/sX: TCP Null, FIN, and Xmas scans
+  --scanflags <flags>: Customize TCP scan flags
+  -sI <zombie host[:probeport]>: Idle scan
+  -sY/sZ: SCTP INIT/COOKIE-ECHO scans
+  -sO: IP protocol scan
+  -b <FTP relay host>: FTP bounce scan
+PORT SPECIFICATION AND SCAN ORDER:
+  -p <port ranges>: Only scan specified ports
+    Ex: -p22; -p1-65535; -p U:53,111,137,T:21-25,80,139,8080,S:9
+  --exclude-ports <port ranges>: Exclude the specified ports from scanning
+  -F: Fast mode - Scan fewer ports than the default scan
+  -r: Scan ports consecutively - don't randomize
+  --top-ports <number>: Scan <number> most common ports
+  --port-ratio <ratio>: Scan ports more common than <ratio>
+SERVICE/VERSION DETECTION:
+  -sV: Probe open ports to determine service/version info
+  --version-intensity <level>: Set from 0 (light) to 9 (try all probes)
+  --version-light: Limit to most likely probes (intensity 2)
+  --version-all: Try every single probe (intensity 9)
+  --version-trace: Show detailed version scan activity (for debugging)
+SCRIPT SCAN:
+  -sC: equivalent to --script=default
+  --script=<Lua scripts>: <Lua scripts> is a comma separated list of
+           directories, script-files or script-categories
+  --script-args=<n1=v1,[n2=v2,...]>: provide arguments to scripts
+  --script-args-file=filename: provide NSE script args in a file
+  --script-trace: Show all data sent and received
+  --script-updatedb: Update the script database.
+  --script-help=<Lua scripts>: Show help about scripts.
+           <Lua scripts> is a comma-separated list of script-files or
+           script-categories.
+OS DETECTION:
+  -O: Enable OS detection
+  --osscan-limit: Limit OS detection to promising targets
+  --osscan-guess: Guess OS more aggressively
+TIMING AND PERFORMANCE:
+  Options which take <time> are in seconds, or append 'ms' (milliseconds),
+  's' (seconds), 'm' (minutes), or 'h' (hours) to the value (e.g. 30m).
+  -T<0-5>: Set timing template (higher is faster)
+  --min-hostgroup/max-hostgroup <size>: Parallel host scan group sizes
+  --min-parallelism/max-parallelism <numprobes>: Probe parallelization
+  --min-rtt-timeout/max-rtt-timeout/initial-rtt-timeout <time>: Specifies
+      probe round trip time.
+  --max-retries <tries>: Caps number of port scan probe retransmissions.
+  --host-timeout <time>: Give up on target after this long
+  --scan-delay/--max-scan-delay <time>: Adjust delay between probes
+  --min-rate <number>: Send packets no slower than <number> per second
+  --max-rate <number>: Send packets no faster than <number> per second
+FIREWALL/IDS EVASION AND SPOOFING:
+  -f; --mtu <val>: fragment packets (optionally w/given MTU)
+  -D <decoy1,decoy2[,ME],...>: Cloak a scan with decoys
+  -S <IP_Address>: Spoof source address
+  -e <iface>: Use specified interface
+  -g/--source-port <portnum>: Use given port number
+  --proxies <url1,[url2],...>: Relay connections through HTTP/SOCKS4 proxies
+  --data <hex string>: Append a custom payload to sent packets
+  --data-string <string>: Append a custom ASCII string to sent packets
+  --data-length <num>: Append random data to sent packets
+  --ip-options <options>: Send packets with specified ip options
+  --ttl <val>: Set IP time-to-live field
+  --spoof-mac <mac address/prefix/vendor name>: Spoof your MAC address
+  --badsum: Send packets with a bogus TCP/UDP/SCTP checksum
+OUTPUT:
+  -oN/-oX/-oS/-oG <file>: Output scan in normal, XML, s|<rIpt kIddi3,
+     and Grepable format, respectively, to the given filename.
+  -oA <basename>: Output in the three major formats at once
+  -v: Increase verbosity level (use -vv or more for greater effect)
+  -d: Increase debugging level (use -dd or more for greater effect)
+  --reason: Display the reason a port is in a particular state
+  --open: Only show open (or possibly open) ports
+  --packet-trace: Show all packets sent and received
+  --iflist: Print host interfaces and routes (for debugging)
+  --append-output: Append to rather than clobber specified output files
+  --resume <filename>: Resume an aborted scan
+  --stylesheet <path/URL>: XSL stylesheet to transform XML output to HTML
+  --webxml: Reference stylesheet from Nmap.Org for more portable XML
+  --no-stylesheet: Prevent associating of XSL stylesheet w/XML output
+MISC:
+  -6: Enable IPv6 scanning
+  -A: Enable OS detection, version detection, script scanning, and traceroute
+  --datadir <dirname>: Specify custom Nmap data file location
+  --send-eth/--send-ip: Send using raw ethernet frames or IP packets
+  --privileged: Assume that the user is fully privileged
+  --unprivileged: Assume the user lacks raw socket privileges
+  -V: Print version number
+  -h: Print this help summary page.
+EXAMPLES:
+  nmap -v -A scanme.nmap.org
+  nmap -v -sn 192.168.0.0/16 10.0.0.0/8
+  nmap -v -iR 10000 -Pn -p 80
+SEE THE MAN PAGE (https://nmap.org/book/man.html) FOR MORE OPTIONS AND EXAMPLES
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 19:56:36.856631
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.11 ---
+Time: 2025-10-03 19:56:36.867872
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.9 ---
+Time: 2025-10-03 19:56:36.914651
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.5 ---
+Time: 2025-10-03 19:56:36.925422
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.8 ---
+Time: 2025-10-03 19:56:36.935901
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 19:56:37.061245
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.12 ---
+Time: 2025-10-03 19:56:37.106937
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.13 ---
+Time: 2025-10-03 19:56:37.129042
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.10 ---
+Time: 2025-10-03 19:56:37.151105
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package hping3[0m
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 19:56:39.964591
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:56:47.476382
+Status: Error
+Error:
+bash: line 1: hping3: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:56:51.979199
+Status: Success
+Output:
+Nmap 7.80 ( https://nmap.org )
+Usage: nmap [Scan Type(s)] [Options] {target specification}
+TARGET SPECIFICATION:
+  Can pass hostnames, IP addresses, networks, etc.
+  Ex: scanme.nmap.org, microsoft.com/24, 192.168.0.1; 10.0.0-255.1-254
+  -iL <inputfilename>: Input from list of hosts/networks
+  -iR <num hosts>: Choose random targets
+  --exclude <host1[,host2][,host3],...>: Exclude hosts/networks
+  --excludefile <exclude_file>: Exclude list from file
+HOST DISCOVERY:
+  -sL: List Scan - simply list targets to scan
+  -sn: Ping Scan - disable port scan
+  -Pn: Treat all hosts as online -- skip host discovery
+  -PS/PA/PU/PY[portlist]: TCP SYN/ACK, UDP or SCTP discovery to given ports
+  -PE/PP/PM: ICMP echo, timestamp, and netmask request discovery probes
+  -PO[protocol list]: IP Protocol Ping
+  -n/-R: Never do DNS resolution/Always resolve [default: sometimes]
+  --dns-servers <serv1[,serv2],...>: Specify custom DNS servers
+  --system-dns: Use OS's DNS resolver
+  --traceroute: Trace hop path to each host
+SCAN TECHNIQUES:
+  -sS/sT/sA/sW/sM: TCP SYN/Connect()/ACK/Window/Maimon scans
+  -sU: UDP Scan
+  -sN/sF/sX: TCP Null, FIN, and Xmas scans
+  --scanflags <flags>: Customize TCP scan flags
+  -sI <zombie host[:probeport]>: Idle scan
+  -sY/sZ: SCTP INIT/COOKIE-ECHO scans
+  -sO: IP protocol scan
+  -b <FTP relay host>: FTP bounce scan
+PORT SPECIFICATION AND SCAN ORDER:
+  -p <port ranges>: Only scan specified ports
+    Ex: -p22; -p1-65535; -p U:53,111,137,T:21-25,80,139,8080,S:9
+  --exclude-ports <port ranges>: Exclude the specified ports from scanning
+  -F: Fast mode - Scan fewer ports than the default scan
+  -r: Scan ports consecutively - don't randomize
+  --top-ports <number>: Scan <number> most common ports
+  --port-ratio <ratio>: Scan ports more common than <ratio>
+SERVICE/VERSION DETECTION:
+  -sV: Probe open ports to determine service/version info
+  --version-intensity <level>: Set from 0 (light) to 9 (try all probes)
+  --version-light: Limit to most likely probes (intensity 2)
+  --version-all: Try every single probe (intensity 9)
+  --version-trace: Show detailed version scan activity (for debugging)
+SCRIPT SCAN:
+  -sC: equivalent to --script=default
+  --script=<Lua scripts>: <Lua scripts> is a comma separated list of
+           directories, script-files or script-categories
+  --script-args=<n1=v1,[n2=v2,...]>: provide arguments to scripts
+  --script-args-file=filename: provide NSE script args in a file
+  --script-trace: Show all data sent and received
+  --script-updatedb: Update the script database.
+  --script-help=<Lua scripts>: Show help about scripts.
+           <Lua scripts> is a comma-separated list of script-files or
+           script-categories.
+OS DETECTION:
+  -O: Enable OS detection
+  --osscan-limit: Limit OS detection to promising targets
+  --osscan-guess: Guess OS more aggressively
+TIMING AND PERFORMANCE:
+  Options which take <time> are in seconds, or append 'ms' (milliseconds),
+  's' (seconds), 'm' (minutes), or 'h' (hours) to the value (e.g. 30m).
+  -T<0-5>: Set timing template (higher is faster)
+  --min-hostgroup/max-hostgroup <size>: Parallel host scan group sizes
+  --min-parallelism/max-parallelism <numprobes>: Probe parallelization
+  --min-rtt-timeout/max-rtt-timeout/initial-rtt-timeout <time>: Specifies
+      probe round trip time.
+  --max-retries <tries>: Caps number of port scan probe retransmissions.
+  --host-timeout <time>: Give up on target after this long
+  --scan-delay/--max-scan-delay <time>: Adjust delay between probes
+  --min-rate <number>: Send packets no slower than <number> per second
+  --max-rate <number>: Send packets no faster than <number> per second
+FIREWALL/IDS EVASION AND SPOOFING:
+  -f; --mtu <val>: fragment packets (optionally w/given MTU)
+  -D <decoy1,decoy2[,ME],...>: Cloak a scan with decoys
+  -S <IP_Address>: Spoof source address
+  -e <iface>: Use specified interface
+  -g/--source-port <portnum>: Use given port number
+  --proxies <url1,[url2],...>: Relay connections through HTTP/SOCKS4 proxies
+  --data <hex string>: Append a custom payload to sent packets
+  --data-string <string>: Append a custom ASCII string to sent packets
+  --data-length <num>: Append random data to sent packets
+  --ip-options <options>: Send packets with specified ip options
+  --ttl <val>: Set IP time-to-live field
+  --spoof-mac <mac address/prefix/vendor name>: Spoof your MAC address
+  --badsum: Send packets with a bogus TCP/UDP/SCTP checksum
+OUTPUT:
+  -oN/-oX/-oS/-oG <file>: Output scan in normal, XML, s|<rIpt kIddi3,
+     and Grepable format, respectively, to the given filename.
+  -oA <basename>: Output in the three major formats at once
+  -v: Increase verbosity level (use -vv or more for greater effect)
+  -d: Increase debugging level (use -dd or more for greater effect)
+  --reason: Display the reason a port is in a particular state
+  --open: Only show open (or possibly open) ports
+  --packet-trace: Show all packets sent and received
+  --iflist: Print host interfaces and routes (for debugging)
+  --append-output: Append to rather than clobber specified output files
+  --resume <filename>: Resume an aborted scan
+  --stylesheet <path/URL>: XSL stylesheet to transform XML output to HTML
+  --webxml: Reference stylesheet from Nmap.Org for more portable XML
+  --no-stylesheet: Prevent associating of XSL stylesheet w/XML output
+MISC:
+  -6: Enable IPv6 scanning
+  -A: Enable OS detection, version detection, script scanning, and traceroute
+  --datadir <dirname>: Specify custom Nmap data file location
+  --send-eth/--send-ip: Send using raw ethernet frames or IP packets
+  --privileged: Assume that the user is fully privileged
+  --unprivileged: Assume the user lacks raw socket privileges
+  -V: Print version number
+  -h: Print this help summary page.
+EXAMPLES:
+  nmap -v -A scanme.nmap.org
+  nmap -v -sn 192.168.0.0/16 10.0.0.0/8
+  nmap -v -iR 10000 -Pn -p 80
+SEE THE MAN PAGE (https://nmap.org/book/man.html) FOR MORE OPTIONS AND EXAMPLES
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 19:57:21.965859
+Status: Connection Failed
+Error: 
+
+--- 172.25.0.3 ---
+Time: 2025-10-03 19:57:24.091286
+Status: Connection Failed
+Error: 
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 19:57:24.468411
+Status: Connection Failed
+Error: 
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 19:57:27.723272
+Status: Success
+Output:
+rook
+sudo: hping: command not found
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 19:57:44.066361
+Status: Success
+Output:
+rook
+sudo: hping3: command not found
+
+--- 172.25.0.8 ---
+Time: 2025-10-03 19:57:58.355060
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 19:57:58.361151
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.13 ---
+Time: 2025-10-03 19:57:58.413866
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.12 ---
+Time: 2025-10-03 19:57:58.418342
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.10 ---
+Time: 2025-10-03 19:57:58.435530
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.5 ---
+Time: 2025-10-03 19:57:58.549354
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.9 ---
+Time: 2025-10-03 19:57:58.551064
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 19:57:58.564206
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.11 ---
+Time: 2025-10-03 19:57:58.570178
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 19:58:01.426205
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 19:58:32.368907
+Status: Success
+Output:
+rook
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 19:58:37.780840
+Status: Error
+Error:
+bash: line 1: nmap: command not found
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 19:58:40.693373
+Status: Error
+Error:
+bash: line 1: nmap: command not found
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 20:02:58.718181
+Status: Success
+Output:
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 172.25.0.6  netmask 255.255.0.0  broadcast 172.25.255.255
+        ether 02:42:ac:19:00:06  txqueuelen 0  (Ethernet)
+        RX packets 4697  bytes 239389 (239.3 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 214  bytes 38381 (38.3 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 20:26:34.505812
+Status: Error
+Error:
+bash: line 1: tree: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 20:26:40.095812
+Status: Success
+Output:
+Nmap 7.80 ( https://nmap.org )
+Usage: nmap [Scan Type(s)] [Options] {target specification}
+TARGET SPECIFICATION:
+  Can pass hostnames, IP addresses, networks, etc.
+  Ex: scanme.nmap.org, microsoft.com/24, 192.168.0.1; 10.0.0-255.1-254
+  -iL <inputfilename>: Input from list of hosts/networks
+  -iR <num hosts>: Choose random targets
+  --exclude <host1[,host2][,host3],...>: Exclude hosts/networks
+  --excludefile <exclude_file>: Exclude list from file
+HOST DISCOVERY:
+  -sL: List Scan - simply list targets to scan
+  -sn: Ping Scan - disable port scan
+  -Pn: Treat all hosts as online -- skip host discovery
+  -PS/PA/PU/PY[portlist]: TCP SYN/ACK, UDP or SCTP discovery to given ports
+  -PE/PP/PM: ICMP echo, timestamp, and netmask request discovery probes
+  -PO[protocol list]: IP Protocol Ping
+  -n/-R: Never do DNS resolution/Always resolve [default: sometimes]
+  --dns-servers <serv1[,serv2],...>: Specify custom DNS servers
+  --system-dns: Use OS's DNS resolver
+  --traceroute: Trace hop path to each host
+SCAN TECHNIQUES:
+  -sS/sT/sA/sW/sM: TCP SYN/Connect()/ACK/Window/Maimon scans
+  -sU: UDP Scan
+  -sN/sF/sX: TCP Null, FIN, and Xmas scans
+  --scanflags <flags>: Customize TCP scan flags
+  -sI <zombie host[:probeport]>: Idle scan
+  -sY/sZ: SCTP INIT/COOKIE-ECHO scans
+  -sO: IP protocol scan
+  -b <FTP relay host>: FTP bounce scan
+PORT SPECIFICATION AND SCAN ORDER:
+  -p <port ranges>: Only scan specified ports
+    Ex: -p22; -p1-65535; -p U:53,111,137,T:21-25,80,139,8080,S:9
+  --exclude-ports <port ranges>: Exclude the specified ports from scanning
+  -F: Fast mode - Scan fewer ports than the default scan
+  -r: Scan ports consecutively - don't randomize
+  --top-ports <number>: Scan <number> most common ports
+  --port-ratio <ratio>: Scan ports more common than <ratio>
+SERVICE/VERSION DETECTION:
+  -sV: Probe open ports to determine service/version info
+  --version-intensity <level>: Set from 0 (light) to 9 (try all probes)
+  --version-light: Limit to most likely probes (intensity 2)
+  --version-all: Try every single probe (intensity 9)
+  --version-trace: Show detailed version scan activity (for debugging)
+SCRIPT SCAN:
+  -sC: equivalent to --script=default
+  --script=<Lua scripts>: <Lua scripts> is a comma separated list of
+           directories, script-files or script-categories
+  --script-args=<n1=v1,[n2=v2,...]>: provide arguments to scripts
+  --script-args-file=filename: provide NSE script args in a file
+  --script-trace: Show all data sent and received
+  --script-updatedb: Update the script database.
+  --script-help=<Lua scripts>: Show help about scripts.
+           <Lua scripts> is a comma-separated list of script-files or
+           script-categories.
+OS DETECTION:
+  -O: Enable OS detection
+  --osscan-limit: Limit OS detection to promising targets
+  --osscan-guess: Guess OS more aggressively
+TIMING AND PERFORMANCE:
+  Options which take <time> are in seconds, or append 'ms' (milliseconds),
+  's' (seconds), 'm' (minutes), or 'h' (hours) to the value (e.g. 30m).
+  -T<0-5>: Set timing template (higher is faster)
+  --min-hostgroup/max-hostgroup <size>: Parallel host scan group sizes
+  --min-parallelism/max-parallelism <numprobes>: Probe parallelization
+  --min-rtt-timeout/max-rtt-timeout/initial-rtt-timeout <time>: Specifies
+      probe round trip time.
+  --max-retries <tries>: Caps number of port scan probe retransmissions.
+  --host-timeout <time>: Give up on target after this long
+  --scan-delay/--max-scan-delay <time>: Adjust delay between probes
+  --min-rate <number>: Send packets no slower than <number> per second
+  --max-rate <number>: Send packets no faster than <number> per second
+FIREWALL/IDS EVASION AND SPOOFING:
+  -f; --mtu <val>: fragment packets (optionally w/given MTU)
+  -D <decoy1,decoy2[,ME],...>: Cloak a scan with decoys
+  -S <IP_Address>: Spoof source address
+  -e <iface>: Use specified interface
+  -g/--source-port <portnum>: Use given port number
+  --proxies <url1,[url2],...>: Relay connections through HTTP/SOCKS4 proxies
+  --data <hex string>: Append a custom payload to sent packets
+  --data-string <string>: Append a custom ASCII string to sent packets
+  --data-length <num>: Append random data to sent packets
+  --ip-options <options>: Send packets with specified ip options
+  --ttl <val>: Set IP time-to-live field
+  --spoof-mac <mac address/prefix/vendor name>: Spoof your MAC address
+  --badsum: Send packets with a bogus TCP/UDP/SCTP checksum
+OUTPUT:
+  -oN/-oX/-oS/-oG <file>: Output scan in normal, XML, s|<rIpt kIddi3,
+     and Grepable format, respectively, to the given filename.
+  -oA <basename>: Output in the three major formats at once
+  -v: Increase verbosity level (use -vv or more for greater effect)
+  -d: Increase debugging level (use -dd or more for greater effect)
+  --reason: Display the reason a port is in a particular state
+  --open: Only show open (or possibly open) ports
+  --packet-trace: Show all packets sent and received
+  --iflist: Print host interfaces and routes (for debugging)
+  --append-output: Append to rather than clobber specified output files
+  --resume <filename>: Resume an aborted scan
+  --stylesheet <path/URL>: XSL stylesheet to transform XML output to HTML
+  --webxml: Reference stylesheet from Nmap.Org for more portable XML
+  --no-stylesheet: Prevent associating of XSL stylesheet w/XML output
+MISC:
+  -6: Enable IPv6 scanning
+  -A: Enable OS detection, version detection, script scanning, and traceroute
+  --datadir <dirname>: Specify custom Nmap data file location
+  --send-eth/--send-ip: Send using raw ethernet frames or IP packets
+  --privileged: Assume that the user is fully privileged
+  --unprivileged: Assume the user lacks raw socket privileges
+  -V: Print version number
+  -h: Print this help summary page.
+EXAMPLES:
+  nmap -v -A scanme.nmap.org
+  nmap -v -sn 192.168.0.0/16 10.0.0.0/8
+  nmap -v -iR 10000 -Pn -p 80
+SEE THE MAN PAGE (https://nmap.org/book/man.html) FOR MORE OPTIONS AND EXAMPLES
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 20:26:52.040518
+Status: Success
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 20:27:00.473757
+Status: Success
+Output:
+rook
+rook
+[1;31mE: [0mInvalid operation installtree[0m
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 20:29:20.474561
+Status: Error
+Error:
+bash: line 1: tree: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 20:38:37.884837
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 20:38:37.888800
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.11 ---
+Time: 2025-10-03 20:38:37.908172
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.3 ---
+Time: 2025-10-03 20:38:37.921242
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 20:38:37.960804
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.8 ---
+Time: 2025-10-03 20:38:37.992424
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.9 ---
+Time: 2025-10-03 20:38:37.995728
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.13 ---
+Time: 2025-10-03 20:38:38.000525
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 20:38:38.002287
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.12 ---
+Time: 2025-10-03 20:38:38.007057
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.10 ---
+Time: 2025-10-03 20:38:38.143677
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.5 ---
+Time: 2025-10-03 20:38:38.152426
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 20:38:39.381387
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 20:39:01.453131
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.8 ---
+Time: 2025-10-03 20:39:01.468267
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 20:39:01.484304
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.10 ---
+Time: 2025-10-03 20:39:01.500686
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 20:39:01.501498
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.11 ---
+Time: 2025-10-03 20:39:01.502338
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.9 ---
+Time: 2025-10-03 20:39:01.502436
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.5 ---
+Time: 2025-10-03 20:39:01.517817
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 20:39:01.600301
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.12 ---
+Time: 2025-10-03 20:39:01.635781
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.3 ---
+Time: 2025-10-03 20:39:01.664205
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.13 ---
+Time: 2025-10-03 20:39:01.670177
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 20:39:04.696896
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.13 ---
+Time: 2025-10-03 20:39:53.286779
+Status: Success
+
+--- 172.25.0.10 ---
+Time: 2025-10-03 20:39:53.288073
+Status: Success
+
+--- 172.25.0.8 ---
+Time: 2025-10-03 20:39:53.289719
+Status: Success
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 20:39:53.318364
+Status: Success
+
+--- 172.25.0.11 ---
+Time: 2025-10-03 20:39:53.318638
+Status: Success
+
+--- 172.25.0.3 ---
+Time: 2025-10-03 20:39:53.324917
+Status: Success
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 20:39:53.335680
+Status: Success
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 20:39:53.366046
+Status: Success
+
+--- 172.25.0.5 ---
+Time: 2025-10-03 20:39:53.368042
+Status: Success
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 20:39:53.451774
+Status: Success
+Output:
+rook
+
+--- 172.25.0.12 ---
+Time: 2025-10-03 20:39:53.483925
+Status: Success
+
+--- 172.25.0.9 ---
+Time: 2025-10-03 20:39:53.485098
+Status: Success
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 20:39:54.731345
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 20:40:11.133253
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 20:40:11.151129
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.8 ---
+Time: 2025-10-03 20:40:11.180216
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 20:40:11.193622
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.3 ---
+Time: 2025-10-03 20:40:11.198035
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 20:40:11.199221
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.5 ---
+Time: 2025-10-03 20:40:11.212265
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.12 ---
+Time: 2025-10-03 20:40:11.213319
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.11 ---
+Time: 2025-10-03 20:40:11.227743
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.9 ---
+Time: 2025-10-03 20:40:11.294530
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.10 ---
+Time: 2025-10-03 20:40:11.304108
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.13 ---
+Time: 2025-10-03 20:40:11.314738
+Status: Error
+Error:
+bash: line 1: treeee: command not found
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 20:40:14.321412
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 20:40:45.253915
+Status: Success
+Output:
+rook
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 20:40:45.266761
+Status: Success
+Output:
+rook
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 20:40:45.282078
+Status: Success
+Output:
+rook
+
+--- 172.25.0.9 ---
+Time: 2025-10-03 20:40:45.282706
+Status: Success
+Output:
+rook
+
+--- 172.25.0.3 ---
+Time: 2025-10-03 20:40:45.282774
+Status: Success
+Output:
+rook
+
+--- 172.25.0.11 ---
+Time: 2025-10-03 20:40:45.283527
+Status: Success
+Output:
+rook
+
+--- 172.25.0.10 ---
+Time: 2025-10-03 20:40:45.316842
+Status: Success
+Output:
+rook
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 20:40:45.347095
+Status: Success
+Output:
+rook
+
+--- 172.25.0.13 ---
+Time: 2025-10-03 20:40:45.434482
+Status: Success
+Output:
+rook
+
+--- 172.25.0.8 ---
+Time: 2025-10-03 20:40:45.437798
+Status: Success
+Output:
+rook
+
+--- 172.25.0.12 ---
+Time: 2025-10-03 20:40:45.469828
+Status: Success
+Output:
+rook
+
+--- 172.25.0.5 ---
+Time: 2025-10-03 20:40:45.499156
+Status: Success
+Output:
+rook
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 20:40:48.471249
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.12 ---
+Time: 2025-10-03 20:42:52.129491
+Status: Success
+
+--- 172.25.0.13 ---
+Time: 2025-10-03 20:43:05.509047
+Status: Success
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 20:43:05.531254
+Status: Success
+
+--- 172.25.0.10 ---
+Time: 2025-10-03 20:43:05.593785
+Status: Success
+
+--- 172.25.0.9 ---
+Time: 2025-10-03 20:43:05.608842
+Status: Success
+
+--- 172.25.0.8 ---
+Time: 2025-10-03 20:43:05.627266
+Status: Success
+
+--- 172.25.0.12 ---
+Time: 2025-10-03 20:43:05.636054
+Status: Success
+
+--- 172.25.0.5 ---
+Time: 2025-10-03 20:43:05.643626
+Status: Success
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 20:43:05.755245
+Status: Success
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 20:43:05.759224
+Status: Success
+
+--- 172.25.0.11 ---
+Time: 2025-10-03 20:43:05.762591
+Status: Success
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 20:43:05.775907
+Status: Success
+
+--- 172.25.0.3 ---
+Time: 2025-10-03 20:43:05.776442
+Status: Success
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 20:43:07.043044
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.6 ---
+Time: 2025-10-03 20:43:42.794091
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.12 ---
+Time: 2025-10-03 20:43:42.803298
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.11 ---
+Time: 2025-10-03 20:43:42.830765
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.7 ---
+Time: 2025-10-03 20:43:42.848708
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.13 ---
+Time: 2025-10-03 20:43:42.919755
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.10 ---
+Time: 2025-10-03 20:43:42.998945
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.9 ---
+Time: 2025-10-03 20:43:43.014911
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.5 ---
+Time: 2025-10-03 20:43:43.027264
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.8 ---
+Time: 2025-10-03 20:43:43.049390
+Status: Success
+Output:
+rook
+rook
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 53%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+[1;31mE: [0mUnable to locate package nmap[0m
+
+--- 172.25.0.1 ---
+Time: 2025-10-03 20:43:45.897269
+Status: Connection Failed
+Error: Authentication failed.
+
+--- 172.25.0.4 ---
+Time: 2025-10-03 22:34:41.183145
+Status: Connection Failed
+Error: 
+
+--- 172.25.0.3 ---
+Time: 2025-10-03 22:34:41.184578
+Status: Connection Failed
+Error: 
+
+--- 172.25.0.2 ---
+Time: 2025-10-03 22:34:41.186357
+Status: Connection Failed
+Error: 
+
+--- 172.25.0.13 ---
+Time: 2025-10-04 09:31:04.312646
+Status: Connection Failed
+Error: [Errno 104] Connection reset by peer
+
+--- 172.25.0.1 ---
+Time: 2025-10-04 09:31:04.315591
+Status: Connection Failed
+Error: [Errno 104] Connection reset by peer
+
+--- 172.25.0.7 ---
+Time: 2025-10-04 09:31:04.721411
+Status: Success
+
+--- 172.25.0.4 ---
+Time: 2025-10-04 09:31:04.728221
+Status: Success
+
+--- 172.25.0.6 ---
+Time: 2025-10-04 09:31:04.872732
+Status: Success
+
+--- 172.25.0.5 ---
+Time: 2025-10-04 09:31:04.876445
+Status: Success
+
+--- 172.25.0.10 ---
+Time: 2025-10-04 09:31:04.888087
+Status: Success
+
+--- 172.25.0.12 ---
+Time: 2025-10-04 09:31:04.888529
+Status: Success
+
+--- 172.25.0.11 ---
+Time: 2025-10-04 09:31:04.899207
+Status: Success
+
+--- 172.25.0.8 ---
+Time: 2025-10-04 09:31:04.902404
+Status: Success
+
+--- 172.25.0.3 ---
+Time: 2025-10-04 09:31:04.905945
+Status: Success
+
+--- 172.25.0.9 ---
+Time: 2025-10-04 09:31:04.908456
+Status: Success
+
+--- 172.25.0.2 ---
+Time: 2025-10-04 09:31:04.920964
+Status: Success
+
+--- 172.25.0.5 ---
+Time: 2025-10-04 09:31:19.076615
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.10 ---
+Time: 2025-10-04 09:31:24.955943
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.12 ---
+Time: 2025-10-04 09:31:25.051900
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.3 ---
+Time: 2025-10-04 09:31:25.057709
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.13 ---
+Time: 2025-10-04 09:31:25.117769
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.4 ---
+Time: 2025-10-04 09:31:25.132107
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.11 ---
+Time: 2025-10-04 09:31:25.150592
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.6 ---
+Time: 2025-10-04 09:31:25.169162
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.9 ---
+Time: 2025-10-04 09:31:25.189869
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.8 ---
+Time: 2025-10-04 09:31:25.190274
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.2 ---
+Time: 2025-10-04 09:31:25.190525
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.7 ---
+Time: 2025-10-04 09:31:25.192605
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.5 ---
+Time: 2025-10-04 09:31:25.194410
+Status: Success
+Output:
+/home/rook
+
+--- 172.25.0.1 ---
+Time: 2025-10-04 09:31:28.119309
+Status: Connection Failed
+Error: Authentication failed.
